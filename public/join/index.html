@@ -2,7 +2,7 @@
 <title>参加申し込み｜練馬ソフトテニスクラブ ドンテスタ</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;padding:28px 5% 70px;max-width:780px;color:#154a3e;background:#fffdf5;font:16px/1.8 system-ui,sans-serif}a{color:inherit}header{display:flex;justify-content:space-between;align-items:center}header a:first-child{font:bold italic 25px Arial;text-decoration:none}h1{font-size:clamp(26px,6vw,36px);margin:30px 0 0}mark{background:linear-gradient(transparent 68%,#f7e784 0);color:inherit}form,section{padding:clamp(16px,4vw,34px);border:1px solid #dbe7dc;background:white;border-radius:24px;margin:24px 0}label,legend{font-weight:700}form>label,fieldset{display:block;margin:0 0 22px}fieldset,legend{border:none;padding:0}fieldset{min-width:0}fieldset label{display:inline-flex;align-items:center;padding:8px 10px;border-radius:12px;background:#f0f6ef;margin:6px 4px 0 0;cursor:pointer}fieldset label:has(:checked){background:#f7e784}input,select,textarea,button{font:inherit;color:inherit}input:not([type=checkbox]),select,textarea{width:100%;padding:11px;border:1px solid #90aa9e;background:white;border-radius:12px;display:block;margin-top:6px}input[type=checkbox]{width:18px;height:18px;accent-color:#12634f;margin:0 6px 0 0}button,#open{display:block;background:#12634f;color:white;border:none;border-radius:30px;padding:13px 16px;font-weight:bold;text-align:center;text-decoration:none;width:100%;cursor:pointer}section button{background:#edf5eb;color:inherit;margin-top:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;padding:15px;background:#fff9de;border-radius:14px}small{font-weight:400}footer{text-align:center}
-</style>
+#open:after,form button:after{content:"";margin:0 .2em .1em .8em;display:inline-block;width:.43em;height:.43em;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(45deg);flex:none}</style>
 <header><a href="/">DONTESTA</a><a href="/">公式サイトへ</a></header>
 <h1><mark>参加申し込み</mark></h1>
 <p>初めての方も、お久しぶりの方も大歓迎です。<br>入力内容を確認し、最後に公式LINEで送信してください。サイトには回答を保存しません。</p>
@@ -20,11 +20,11 @@
 </form>
 <section hidden id="review" tabindex="-1"><h2>申し込み文の確認</h2><pre id="draft"></pre>
 <p>「公式LINEを開く」を押すと、上の文章がLINEに渡ります。ドンテスタのトークで<strong>送信ボタンを押すと受付完了</strong>です。</p>
-<a id="open" rel="noreferrer">公式LINEを開く ↗</a>
+<a id="open" rel="noreferrer">公式LINEを開く</a>
 <button id="edit">入力内容を修正する</button>
 <p>文章が表示されない場合は、コピーして公式LINEに貼り付けてください。</p>
 <button id="copy">申し込み文をコピー</button><div role="status" id="notice"></div></section>
-<footer><a href="https://lin.ee/8t4TZ0D">公式LINEを友だち追加・相談する ↗</a></footer>
+<footer><a href="https://lin.ee/8t4TZ0D">公式LINEを友だち追加・相談する</a></footer>
 <script>
 const byId=id=>document.getElementById(id);
 const form=byId('entry'),review=byId('review'),draft=byId('draft');
