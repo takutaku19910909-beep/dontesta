@@ -1,0 +1,56 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>参加申し込み｜練馬ソフトテニスクラブ ドンテスタ</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:28px 5% 70px;max-width:780px;color:#154a3e;background:#fffdf5;font:16px/1.8 system-ui,sans-serif}a{color:inherit}header{display:flex;justify-content:space-between;align-items:center}header a:first-child{font:bold italic 25px Arial;text-decoration:none}h1{font-size:clamp(26px,6vw,36px);margin:30px 0 0}mark{background:linear-gradient(transparent 68%,#f7e784 0);color:inherit}form,section{padding:clamp(16px,4vw,34px);border:1px solid #dbe7dc;background:white;border-radius:24px;margin:24px 0}label,legend{font-weight:700}form>label,fieldset{display:block;margin:0 0 22px}fieldset,legend{border:none;padding:0}fieldset{min-width:0}fieldset label{display:inline-flex;align-items:center;padding:8px 10px;border-radius:12px;background:#f0f6ef;margin:6px 4px 0 0;cursor:pointer}fieldset label:has(:checked){background:#f7e784}input,select,textarea,button{font:inherit;color:inherit}input:not([type=checkbox]),select,textarea{width:100%;padding:11px;border:1px solid #90aa9e;background:white;border-radius:12px;display:block;margin-top:6px}input[type=checkbox]{width:18px;height:18px;accent-color:#12634f;margin:0 6px 0 0}button,#open{display:block;background:#12634f;color:white;border:none;border-radius:30px;padding:13px 16px;font-weight:bold;text-align:center;text-decoration:none;width:100%;cursor:pointer}section button{background:#edf5eb;color:inherit;margin-top:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;padding:15px;background:#fff9de;border-radius:14px}small{font-weight:400}footer{text-align:center}
+</style>
+<header><a href="/">DONTESTA</a><a href="/">公式サイトへ</a></header>
+<h1><mark>参加申し込み</mark></h1>
+<p>初めての方も、お久しぶりの方も大歓迎です。<br>入力内容を確認し、最後に公式LINEで送信してください。サイトには回答を保存しません。</p>
+<noscript>フォームにはJavaScriptが必要です。下の公式LINEから直接ご連絡いただけます。</noscript>
+<form id="entry" hidden autocomplete="off" method="post">
+<label>お名前 <small>（ニックネーム可）</small><input required pattern=".*\S.*" maxlength="24" name="お名前" placeholder="例　さくら"></label>
+<label>参加希望<select name="参加希望" required><option value="">選んでください</option><option>体験参加</option><option>入会希望</option><option>運営希望</option></select></label>
+<label>年代<select name="年代" required><option value="">選んでください</option><option>10代以下</option><option>20代</option><option>30代</option><option>40代</option><option>50代</option><option>60代以上</option></select></label>
+<label>性別（任意）<select name="性別"><option value="">回答しない</option><option>女性</option><option>男性</option><option>その他</option></select></label>
+<label>ソフトテニス歴<select name="ソフトテニス歴" required><option value="">選んでください</option><option>初めて</option><option>1年未満</option><option>1〜3年</option><option>4〜6年</option><option>7年以上</option></select></label>
+<fieldset data-options="月 火 水 木 金 土 日 祝日" data-name="希望曜日"><legend>参加しやすい曜日 <small>（任意・複数可）</small></legend></fieldset>
+<fieldset data-options="午前 午後 夜" data-name="希望時間帯"><legend>参加しやすい時間帯 <small>（任意・複数可）</small></legend></fieldset>
+<label>質問・ご要望（任意）<textarea rows="3" maxlength="180" name="質問・ご要望" placeholder="例　ラケットを借りられますか？"></textarea></label>
+<button>入力内容を確認する</button>
+</form>
+<section hidden id="review" tabindex="-1"><h2>申し込み文の確認</h2><pre id="draft"></pre>
+<p>「公式LINEを開く」を押すと、上の文章がLINEに渡ります。ドンテスタのトークで<strong>送信ボタンを押すと受付完了</strong>です。</p>
+<a id="open" rel="noreferrer">公式LINEを開く ↗</a>
+<button id="edit">入力内容を修正する</button>
+<p>文章が表示されない場合は、コピーして公式LINEに貼り付けてください。</p>
+<button id="copy">申し込み文をコピー</button><div role="status" id="notice"></div></section>
+<footer><a href="https://lin.ee/8t4TZ0D">公式LINEを友だち追加・相談する ↗</a></footer>
+<script>
+const byId=id=>document.getElementById(id);
+const form=byId('entry'),review=byId('review'),draft=byId('draft');
+for(const group of form.querySelectorAll('fieldset')){
+ for(const value of group.dataset.options.split(' ')){
+  const label=document.createElement('label'),input=document.createElement('input');
+  input.type='checkbox';input.name=group.dataset.name;input.value=value;
+  label.append(input,value);group.append(label);
+ }
+}
+form.onsubmit=e=>{
+ e.preventDefault();
+ const data=new FormData(form),rows=['🎾 ドンテスタ参加申し込み'];
+ for(const key of new Set(data.keys())){
+  const value=data.getAll(key).join('・').trim();
+  if(value)rows.push(key+'：'+value);
+ }
+ draft.textContent=rows.join('\n');
+ byId('open').href='https://line.me/R/oaMessage/%40816tahfs/?'+encodeURIComponent(draft.textContent);
+ byId('notice').textContent='';
+ form.hidden=true;review.hidden=false;review.focus();review.scrollIntoView();
+};
+byId('edit').onclick=()=>{review.hidden=true;form.hidden=false;form.elements[0].focus();form.scrollIntoView()};
+byId('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(draft.textContent);byId('notice').textContent='コピーしました。'}
+ catch{window.getSelection().selectAllChildren(draft);byId('notice').textContent='選択した文章を長押ししてコピーしてください。'}
+};
+form.hidden=false;
+</script></html>
