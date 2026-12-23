@@ -20,8 +20,21 @@ main .btn.line{background:#087a47;color:white;margin-top:12px}main .btn.line:hov
 #concept video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#163d35;border-radius:22px;box-shadow:0 12px 30px #12493d20;object-fit:contain}
 #concept figcaption{margin:12px 0 0;line-height:1.6}
 @media(max-width:850px){#concept{grid-template-columns:1fr;gap:28px;padding:52px 7%;text-align:center}#concept p{margin-left:auto;margin-right:auto}#concept .btn{margin:auto}#concept .movie{margin:0 auto;max-width:320px}}
+
+#join-flow{background:#e5f3ea;text-align:center;border-top:1px solid #d5e7dc}
+#join-flow h2{margin:6px 0 14px;line-height:1.4}
+#join-flow .join-intro{max-width:630px;margin:0 auto;line-height:1.8}
+#join-flow .join-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:36px auto 28px;max-width:1120px;text-align:left}
+#join-flow .join-steps li{position:relative;min-width:0;background:#fffdf6;border:1px solid #c5d9cb;border-radius:20px;padding:22px 20px 24px}
+#join-flow .step-no{display:inline-block;color:#14634e;font:bold 13px Arial;letter-spacing:1.8px;background:#f7e784;border-radius:20px;padding:8px 12px}
+#join-flow li h3{font-size:19px;line-height:1.45;margin:15px 0 8px}
+#join-flow li p{font-size:14px;line-height:1.85;margin:0}
+#join-flow .btn{margin:0 auto}
+#join-flow .join-note{font-size:13px;line-height:1.8;margin:16px auto 0;color:#4e6a5d;max-width:620px}
+@media(max-width:1000px){#join-flow .join-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){#join-flow .join-steps{grid-template-columns:1fr;gap:12px;margin:26px 0 24px}#join-flow .join-steps li{display:grid;grid-template-columns:65px minmax(0,1fr);column-gap:12px;padding:17px 14px;border-radius:15px;align-items:start}#join-flow .step-no{grid-row:1/3;justify-self:start;padding:7px 9px;letter-spacing:.7px;font-size:12px;margin-top:3px}#join-flow li h3{margin:0 0 5px;font-size:17px}#join-flow li p{grid-column:2;font-size:13px;line-height:1.75}}
 </style>
-<header><a class="brand" href="#"><svg width="48" height="48" viewBox="0 0 50 50"><circle cx="25" cy="25" r="23" fill="#14634e"/><path d="M4 16Q31 22 33 47M17 3Q19 28 46 34" fill="none" stroke="#fffdf6" stroke-width="3"/></svg><span>DONTESTA<small>練馬ソフトテニスクラブ</small></span></a><nav><a href="#about">クラブ紹介</a><a href="#place">活動場所</a><a href="#flow">練習会の流れ</a><a href="#trial">参加について</a><a href="#faq">よくある質問</a></nav><a class="btn" href="/join/">参加申し込み</a></header>
+<header><a class="brand" href="#"><svg width="48" height="48" viewBox="0 0 50 50"><circle cx="25" cy="25" r="23" fill="#14634e"/><path d="M4 16Q31 22 33 47M17 3Q19 28 46 34" fill="none" stroke="#fffdf6" stroke-width="3"/></svg><span>DONTESTA<small>練馬ソフトテニスクラブ</small></span></a><nav><a href="#about">クラブ紹介</a><a href="#place">活動場所</a><a href="#flow">練習会の流れ</a><a href="#join-flow">参加手順</a><a href="#faq">よくある質問</a></nav><a class="btn" href="/join/">参加申し込み</a></header>
 <main><div><strong class="launch">2027年4月始動！！</strong><h1>ラリーの先に、<br><mark>新しい仲間。</mark></h1><p>練馬ソフトテニスクラブ「ドンテスタ」<br>立ち上げから一緒に、どんなクラブにするか<br>考えてくれる仲間を募集しています。</p><a class="btn line" href="/join/">参加申し込みはこちら</a></div>
 <figure><img src="court.jpg" alt="コートで笑顔を交わすプレーヤーのイメージ"><svg class="seal" viewBox="0 0 140 140"><circle cx="70" cy="70" r="69" fill="#f7e784"/><defs><path id="ring" d="M70 70m-51 0a51 51 0 1 1 102 0a51 51 0 1 1-102 0"/></defs><text fill="#164b3b" font-family="Arial" font-weight="bold" font-size="13"><textPath href="#ring" textLength="318">DONTESTA ✳ SOFT TENNIS CLUB ✳ NERIMA ✳ </textPath></text><g stroke="#164b3b" stroke-width="3" fill="none" transform="rotate(35 70 70)"><ellipse cx="70" cy="55" rx="19" ry="24"/><path d="M53 66L68 90V110H72V90L87 66M60 35V75M70 31V79M80 35V75M53 45H87M51 55H89M53 65H87" stroke-width="2"/></g><circle cx="91" cy="91" r="10" fill="#164b3b"/></svg></figure></main>
 <section id="team"><div><b>JOIN THE TEAM</b><h2>運営メンバー募集</h2>
@@ -57,6 +70,18 @@ main .btn.line{background:#087a47;color:white;margin-top:12px}main .btn.line:hov
 <details><summary>一人で参加しても、練習相手は見つかりますか？</summary><p>お一人での参加も歓迎です。練習では相手を替えながら打ち合うので、ペアを組んで来る必要はありません。着いたら「今日が初参加です」と声をかけてくださいね。</p></details>
 <details><summary>学生時代以来で、体力にも自信がありません。</summary><p>久しぶりの方も大歓迎です。短いラリーで少しずつ感覚を取り戻しながら、休憩もご自分のペースで取ってください。</p></details>
 <details><summary>ラケットを持っていません。体験前に買う必要はありますか？</summary><p>購入する前に、まずは貸し出しが可能かお問い合わせください。当日は運動しやすい服装で、テニスシューズ、飲み物、タオルをご用意ください。</p></details></section>
+<section id="join-flow" aria-labelledby="join-flow-title">
+<b>HOW TO JOIN</b><h2 id="join-flow-title">参加手順</h2>
+<p class="join-intro">初めての方も、お一人でも大丈夫。<br>お問い合わせから体験参加・入会までの流れをご紹介します。</p>
+<ol class="join-steps">
+<li><span class="step-no">STEP 01</span><h3>フォームに入力</h3><p>「参加申し込み」から、体験参加・入会・運営希望など、ご希望の内容をご入力ください。</p></li>
+<li><span class="step-no">STEP 02</span><h3>公式LINEで送信</h3><p>入力内容を確認し、公式LINEを開いて申し込み文を送信してください。</p></li>
+<li><span class="step-no">STEP 03</span><h3>体験参加</h3><p>練習日や集合場所を確認し、都合の合う日程でご参加ください。初めての方も歓迎です。</p></li>
+<li><span class="step-no">STEP 04</span><h3>入会・活動スタート</h3><p>入会後はメンバー専用のLINEオープンチャットへご案内します。練習日程や出欠を共有します。</p></li>
+</ol>
+<a class="btn" href="/join/">参加申し込みへ進む</a>
+<p class="join-note">2027年4月始動予定。初回練習日は決まり次第お知らせします。<br>運営メンバーへの応募も同じフォームから受け付けています。</p>
+</section>
 <section id="trial"><b>CONTACT</b><h2>公式LINEで新規受付</h2>
 <p>体験・入会・運営をご希望の方は、フォームで申し込み文を作り、公式LINEで送信してください。<br>質問だけの方は、友だち追加後にそのままご相談ください。</p>
 <a class="btn" style="margin:0 auto 16px;background:#f7e784;color:#144c40" href="/join/">参加希望の方はこちら</a>
