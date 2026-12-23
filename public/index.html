@@ -40,18 +40,24 @@ main .btn.line{background:#087a47;color:white;margin-top:12px}main .btn.line:hov
 @media(max-width:1000px){#join-flow .join-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){#join-flow .join-steps{grid-template-columns:1fr;gap:12px;margin:26px 0 24px}#join-flow .join-steps li{display:block;padding:20px 18px;border-radius:15px;text-align:center}#join-flow .step-no{padding:7px 12px;font-size:12px}#join-flow li h3{margin:12px 0 6px;font-size:17px}#join-flow li p{font-size:14px;line-height:1.75}#join-flow .join-actions{flex-direction:column;align-items:stretch;max-width:330px;margin:auto}#join-flow .join-actions .btn{width:100%}}
 
-.hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-bottom:3px}
-.member-count{display:inline-flex;align-items:center;gap:8px;border:1px solid #a6c8b9;border-radius:16px;background:#e5f3ea;padding:7px 14px;color:#12493d;line-height:1.2}
-.member-count .member-label{font-weight:700;font-size:12px;white-space:nowrap}
-.member-count strong{font:bold 28px/1 Arial,sans-serif;color:#12634f;white-space:nowrap}
-.member-count strong small{font:bold 13px/1 sans-serif;color:#12634f;margin-left:3px}
+.hero-meta{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:3px}
+.member-count{width:100%;max-width:390px;border:1px solid #a6c8b9;border-radius:16px;background:#e5f3ea;padding:11px 13px 13px;color:#12493d;line-height:1.2;min-width:0}
+.member-count .member-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:11px}
+.member-count .member-label{font-weight:700;font-size:12px}
 .member-count time{font-size:10px;white-space:nowrap;color:#4e6a5d}
-@media(max-width:900px){.hero-meta{gap:10px 12px}.member-count{padding:7px 11px;gap:7px}.member-count strong{font-size:25px}}
+.member-count .member-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;text-align:center}
+.member-count .member-stat{min-width:0;border-left:1px solid #bfd8cb;padding:1px 3px}
+.member-count .member-stat:first-child{border:0}
+.member-count .stat-label{display:block;font-size:11px;font-weight:700;margin-bottom:5px;white-space:nowrap}
+.member-count strong{font:bold 24px/1 Arial,sans-serif;color:#12634f;white-space:nowrap}
+.member-count strong small{font:bold 11px/1 sans-serif;color:#12634f;margin-left:2px}
+@media(max-width:900px){.hero-meta{gap:10px}.member-count{max-width:390px}}
+@media(max-width:360px){.member-count{padding:10px 8px}.member-count strong{font-size:21px}.member-count .stat-label{font-size:10px}}
 </style>
 </head>
 <body>
 <header><a class="brand" href="#"><svg width="48" height="48" viewBox="0 0 50 50"><circle cx="25" cy="25" r="23" fill="#14634e"/><path d="M4 16Q31 22 33 47M17 3Q19 28 46 34" fill="none" stroke="#fffdf6" stroke-width="3"/></svg><span>DONTESTA<small>練馬ソフトテニスクラブ</small></span></a><nav><a href="#about">クラブ紹介</a><a href="#place">活動場所</a><a href="#flow">練習会の流れ</a><a href="#join-flow">参加手順</a><a href="#faq">よくある質問</a></nav><a class="btn" href="#join-flow">参加申し込み</a></header>
-<main><div><div class="hero-meta"><strong class="launch">2027年4月始動！！</strong><div class="member-count"><span class="member-label">現在の参加メンバー</span><strong>3<small>名</small></strong><time datetime="2026-12-23">12月23日現在</time></div></div><h1>ラリーの先に、<br><mark>新しい仲間。</mark></h1><p>練馬ソフトテニスクラブ「ドンテスタ」<br>立ち上げから一緒に、どんなクラブにするか<br>考えてくれる仲間を募集しています。</p><a class="btn line" href="#join-flow">参加申し込みはこちら</a></div>
+<main><div><div class="hero-meta"><strong class="launch">2027年4月始動！！</strong><div class="member-count"><div class="member-head"><span class="member-label">現在の参加メンバー</span><time datetime="2026-12-23">12月23日現在</time></div><div class="member-stats"><div class="member-stat"><span class="stat-label">男性</span><strong>2<small>人</small></strong></div><div class="member-stat"><span class="stat-label">女性</span><strong>1<small>人</small></strong></div><div class="member-stat"><span class="stat-label">計</span><strong>3<small>人</small></strong></div><div class="member-stat"><span class="stat-label">平均年齢</span><strong>33<small>歳</small></strong></div></div></div></div><h1>ラリーの先に、<br><mark>新しい仲間。</mark></h1><p>練馬ソフトテニスクラブ「ドンテスタ」<br>立ち上げから一緒に、どんなクラブにするか<br>考えてくれる仲間を募集しています。</p><a class="btn line" href="#join-flow">参加申し込みはこちら</a></div>
 <figure><img src="court.jpg" alt="コートで笑顔を交わすプレーヤーのイメージ"><svg class="seal" viewBox="0 0 140 140"><circle cx="70" cy="70" r="69" fill="#f7e784"/><defs><path id="ring" d="M70 70m-51 0a51 51 0 1 1 102 0a51 51 0 1 1-102 0"/></defs><text fill="#164b3b" font-family="Arial" font-weight="bold" font-size="13"><textPath href="#ring" textLength="318">DONTESTA ✳ SOFT TENNIS CLUB ✳ NERIMA ✳ </textPath></text><g stroke="#164b3b" stroke-width="3" fill="none" transform="rotate(35 70 70)"><ellipse cx="70" cy="55" rx="19" ry="24"/><path d="M53 66L68 90V110H72V90L87 66M60 35V75M70 31V79M80 35V75M53 45H87M51 55H89M53 65H87" stroke-width="2"/></g><circle cx="91" cy="91" r="10" fill="#164b3b"/></svg></figure></main>
 <section id="team"><div><b>JOIN THE TEAM</b><h2>運営メンバー募集</h2>
 <p>「初めて来た人にも、すぐにラリーの相手が見つかるといいな」<br>「練習の合間に、みんなの名前を覚えられる時間がほしい」</p>
