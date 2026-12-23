@@ -12,7 +12,15 @@
 #team{background:#ffefe5}#team>div{max-width:740px;margin:auto}#team p{margin-bottom:18px}#team .btn{margin-top:28px}
 @media(max-width:400px){header .btn{padding:8px 10px;gap:3px;font-size:11px}.brand{font-size:18px}}
 .launch{display:inline-block;background:#f7e784;color:#12493d;font-size:clamp(16px,1.45vw,22px);letter-spacing:.05em;padding:3px 13px 3px 20px;border-radius:50px;transform:rotate(-3deg)}
-main .btn.line{background:#087a47;color:white;margin-top:12px}main .btn.line:hover{background:#12503d}</style>
+main .btn.line{background:#087a47;color:white;margin-top:12px}main .btn.line:hover{background:#12503d}
+#concept{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,400px);align-items:center;gap:clamp(32px,7vw,110px);max-width:1200px;margin:0 auto;padding:80px 10%}
+#concept h2{line-height:1.4;margin:8px 0 20px}
+#concept p{max-width:480px}
+#concept .movie{width:100%;max-width:350px;justify-self:center;margin:0}
+#concept video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#163d35;border-radius:22px;box-shadow:0 12px 30px #12493d20;object-fit:contain}
+#concept figcaption{margin:12px 0 0;line-height:1.6}
+@media(max-width:850px){#concept{grid-template-columns:1fr;gap:28px;padding:52px 7%;text-align:center}#concept p{margin-left:auto;margin-right:auto}#concept .btn{margin:auto}#concept .movie{margin:0 auto;max-width:320px}}
+</style>
 <header><a class="brand" href="#"><svg width="48" height="48" viewBox="0 0 50 50"><circle cx="25" cy="25" r="23" fill="#14634e"/><path d="M4 16Q31 22 33 47M17 3Q19 28 46 34" fill="none" stroke="#fffdf6" stroke-width="3"/></svg><span>DONTESTA<small>練馬ソフトテニスクラブ</small></span></a><nav><a href="#about">クラブ紹介</a><a href="#place">活動場所</a><a href="#flow">練習会の流れ</a><a href="#trial">参加について</a><a href="#faq">よくある質問</a></nav><a class="btn" href="/join/">参加申し込み</a></header>
 <main><div><strong class="launch">2027年4月始動！！</strong><h1>ラリーの先に、<br><mark>新しい仲間。</mark></h1><p>練馬ソフトテニスクラブ「ドンテスタ」<br>立ち上げから一緒に、どんなクラブにするか<br>考えてくれる仲間を募集しています。</p><a class="btn line" href="/join/">参加申し込みはこちら</a></div>
 <figure><img src="court.jpg" alt="コートで笑顔を交わすプレーヤーのイメージ"><svg class="seal" viewBox="0 0 140 140"><circle cx="70" cy="70" r="69" fill="#f7e784"/><defs><path id="ring" d="M70 70m-51 0a51 51 0 1 1 102 0a51 51 0 1 1-102 0"/></defs><text fill="#164b3b" font-family="Arial" font-weight="bold" font-size="13"><textPath href="#ring" textLength="318">DONTESTA ✳ SOFT TENNIS CLUB ✳ NERIMA ✳ </textPath></text><g stroke="#164b3b" stroke-width="3" fill="none" transform="rotate(35 70 70)"><ellipse cx="70" cy="55" rx="19" ry="24"/><path d="M53 66L68 90V110H72V90L87 66M60 35V75M70 31V79M80 35V75M53 45H87M51 55H89M53 65H87" stroke-width="2"/></g><circle cx="91" cy="91" r="10" fill="#164b3b"/></svg></figure></main>
@@ -22,6 +30,10 @@ main .btn.line{background:#087a47;color:white;margin-top:12px}main .btn.line:hov
 <p>2027年4月の始動に向けて準備中です。初回の練習日は決まり次第お知らせします。コートの予約や日程の相談から、当日の声かけ、練習メニューの工夫まで、どんな役割を分け合うかもこれからです。</p>
 <a class="btn" href="#trial">参加について見る</a></div></section>
 <section id="about"><div><b>ABOUT US</b><h2>ドンテスタって？</h2></div><p>東京・練馬で新しく立ち上げる社会人ソフトテニスクラブです。<br>学生時代のラケットをもう一度握りたい方も、仕事以外の仲間と気持ちよく汗を流したい方も。20代から40代の男女が、気軽に声をかけ合えるコートを目指しています。<br><a href="#place">活動場所を見る ↓</a>　<a href="#flow">練習会の流れ ↓</a></p></section>
+<section id="concept" aria-labelledby="concept-title">
+<div><b>CONCEPT MOVIE</b><h2 id="concept-title">大人になっても、<br>新しい仲間はできる。</h2><p>仕事だけでは出会えない仲間と、心地よい汗を流す週末。<br>ドンテスタが目指す、新しい居場所を15秒の映像にしました。</p><a class="btn" href="/join/">初期メンバーに応募する</a></div>
+<figure class="movie"><video controls playsinline preload="none" poster="/concept-poster.jpg" width="540" height="960" aria-label="ドンテスタのコンセプトムービー（15秒）"><source src="/concept.mp4" type="video/mp4">動画の再生に対応したブラウザでご覧ください。</video><figcaption>15秒・BGM付き｜AIイラストによるイメージ映像</figcaption></figure>
+</section>
 <section id="place"><figure><img src="park.jpg" width="420" height="315" loading="lazy" alt="豊玉中公園庭球場の人工芝コートと周囲の木々"><figcaption>写真出典：<a href="https://www.shisetsu-tds.jp/tokyo-nerima-toyotamanaka-tennis/" target="_blank" rel="noopener">「豊玉中公園庭球場」指定管理者公式サイト ↗</a></figcaption></figure>
 <div><b>ACCESS</b><h2>活動場所</h2>
 <h3><a href="https://www.city.nerima.tokyo.jp/shisetsu/koen/undo/toyo.html" target="_blank" rel="noopener">豊玉中公園庭球場 ↗</a></h3>
