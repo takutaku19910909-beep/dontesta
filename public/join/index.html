@@ -11,7 +11,8 @@
 <form id="entry" hidden autocomplete="off" method="post">
 <label>お名前 <small>（ニックネーム可）</small><input required pattern=".*\S.*" maxlength="24" name="お名前" placeholder="例　さくら"></label>
 <label>参加希望<select name="参加希望" required><option value="">選んでください</option><option>体験参加</option><option>入会希望</option><option>運営希望</option></select></label>
-<label>年代<select name="年代" required><option value="">選んでください</option><option>18〜19歳</option><option>20代</option><option>30代</option><option>40代</option><option>50代</option><option>60代以上</option></select></label>
+<label>年齢 <small>（平均年齢の集計に使用します）</small><input type="number" name="年齢" required min="18" max="120" step="1" inputmode="numeric" placeholder="例　35"></label>
+<label>練馬区にお住まいですか？<select name="練馬区在住" required><option value="">選んでください</option><option value="はい">はい（練馬区在住）</option><option value="いいえ">いいえ（練馬区外在住）</option></select><small>※練馬区にお住まいでない方もご参加いただけます。</small></label>
 <label>性別（任意）<select name="性別"><option value="">回答しない</option><option>女性</option><option>男性</option><option>その他</option></select></label>
 <label>ソフトテニス歴<select name="ソフトテニス歴" required><option value="">選んでください</option><option>初めて</option><option>1年未満</option><option>1〜3年</option><option>4〜6年</option><option>7年以上</option></select></label>
 <fieldset data-options="月 火 水 木 金 土 日 祝日" data-name="希望曜日"><legend>参加しやすい曜日 <small>（任意・複数可）</small></legend></fieldset>
@@ -41,7 +42,7 @@ form.onsubmit=e=>{
  const data=new FormData(form),rows=['🎾 ドンテスタ参加申し込み'];
  for(const key of new Set(data.keys())){
   const value=data.getAll(key).join('・').trim();
-  if(value)rows.push(key+'：'+value);
+  if(value)rows.push(key+'：'+value+(key==='年齢'?'歳':''));
  }
  draft.textContent=rows.join('\n');
  byId('open').href='https://line.me/R/oaMessage/%40816tahfs/?'+encodeURIComponent(draft.textContent);
